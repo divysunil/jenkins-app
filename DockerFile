@@ -1,0 +1,4 @@
+FROM eclipse-temurin:25-jdk As build
+EXPOSE 9090
+ADD target/jenkins-app.jar jenkins-app.jar
+ENTRYPOINT ["java","-jar","jenkins-app.jar"]
